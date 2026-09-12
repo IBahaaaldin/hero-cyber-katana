@@ -11,7 +11,7 @@
 
 👉 **[Launch Live Website](https://IBahaaaldin.github.io/hero-cyber-katana/)**
 
-![Hero 5: Cyber Samurai & Katana Loop Preview](preview.png)
+![Hero 5: Cyber Samurai & Katana Loop Preview](https://ibahaaaldin.github.io/hero-cyber-katana/preview.png)
 
 ---
 
