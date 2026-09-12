@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bahaa Mohammed | The Equalizer — Full-Stack Product Engineer Dubai</title>
+  <meta name="description" content="Hero 5: The Equalizer Neon Cyber-Samurai Edition for Bahaa Mohammed. High-scale marketplaces, escrow engines, and AI systems in Dubai.">
+  
+  <link rel="icon" href="assets/bahaa_logo_transparent.png" type="image/png">
+  
+  <!-- Futuristic Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Syncopate:wght@400;700&family=Tajawal:wght@400;500;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="hero5.css">
+</head>
+<body class="lang-en theme-equalizer">
+
+  <!-- Main Viewport Canvas (Strict zero scrolling, 100vh) -->
+  <main class="viewport-wrapper" id="viewportWrapper">
+    <div class="equalizer-card" id="equalizerCard">
+
+      <!-- Ambient Background Layer with Dual Violet/Cyan Lighting -->
+      <div class="card-ambient-backdrop" aria-hidden="true">
+        <div class="neon-light-cone-cyan"></div>
+        <div class="neon-light-cone-magenta"></div>
+        <div class="ambient-grid-overlay"></div>
+        <div class="saber-horizontal-flare"></div>
+      </div>
+
+      <!-- Centerpiece 3D Cyber-Warrior Stage -->
+      <div class="equalizer-stage" id="equalizerStage">
+        <!-- Giant Ultra-Wide Backdrop Typography -->
+        <div class="equalizer-title-wrap" id="titleWrap">
+          <h1 class="equalizer-title" aria-label="EQUALIZER">
+            <span class="eq-char">E</span>
+            <span class="eq-char">Q</span>
+            <span class="eq-char">U</span>
+            <span class="eq-char">A</span>
+            <span class="eq-char">L</span>
+            <span class="eq-char">I</span>
+            <span class="eq-char">Z</span>
+            <span class="eq-char">E</span>
+            <span class="eq-char">R</span>
+          </h1>
+          <p class="equalizer-sub" 
+             data-en="He Can Effortlessly Deploy What Others Cannot Build" 
+             data-ar="يبني ويسلم بسلاسة ما يعجز الآخرون عن إنجازه">
+            He Can Effortlessly Deploy What Others Cannot Build
+          </p>
+        </div>
+
+        <!-- Dynamic Character Visual with Glowing Neon Katana Video Layer -->
+        <div class="character-visual-wrap" id="charVisualWrap">
+          <video class="katana-character-video" id="katanaCharVideo" autoplay loop muted playsinline aria-hidden="true">
+            <source src="assets/hero5_katana_clean.mp4" type="video/mp4">
+            <!-- Fallback Image -->
+            <img src="assets/bahaa_katana_cyber.jpg" 
+                 alt="Bahaa Mohammed Cyber-Samurai Product Architect" 
+                 class="katana-character-img" 
+                 id="katanaCharImg"
+                 draggable="false">
+          </video>
+          <div class="katana-blade-glow-emitter" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <!-- Interactive UI Foreground Overlay (Single-Row Navigation Header) -->
+      <div class="equalizer-content-grid">
+        
+        <header class="equalizer-header">
+          <!-- Brand Logo Block -->
+          <div class="brand-block">
+            <a href="#about" class="brand-link" data-modal="about">
+              <div class="logo-box">
+                <img src="assets/bahaa_logo_transparent.png" alt="B" class="logo-img">
+              </div>
+              <div class="brand-labels">
+                <span class="brand-name">BAHAA MOHAMMED</span>
+                <span class="brand-role" data-en="FULL-STACK PRODUCT ENGINEER" data-ar="مهندس منتجات برمجية">FULL-STACK PRODUCT ENGINEER</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Top Right Nav Cluster: Links + Quick Hero Switchers + Lang + Menu -->
+          <div class="nav-cluster">
+            <nav class="equalizer-nav" aria-label="Primary Navigation">
+              <a href="#about" class="nav-item" data-modal="about" data-en="ABOUT" data-ar="عني">ABOUT</a>
+              <a href="#platforms" class="nav-item" data-modal="platforms" data-en="PLATFORMS" data-ar="المنصات">PLATFORMS</a>
+              <a href="#works" class="nav-item" data-modal="client-work" data-en="WORKS" data-ar="الأعمال">WORKS</a>
+              <a href="#statements" class="nav-item" data-modal="ai" data-en="STATEMENTS" data-ar="البيانات">STATEMENTS</a>
+              <a href="#contact" class="nav-item" data-modal="contact" data-en="CONTACT" data-ar="اتصل">CONTACT</a>
+            </nav>
+
+            <!-- Language Switcher Pill -->
+            <button class="lang-toggle-btn" id="btnLangToggle" title="Toggle English / Arabic" aria-label="Toggle language">
+              <span class="lang-tag" id="langTag">AR</span>
+              <span class="lang-name" id="langName">العربية</span>
+            </button>
+
+            <!-- Hamburger Button for Full Drawer -->
+            <button class="hamburger-btn" id="hamburgerBtn" aria-label="Open portfolio menu" aria-expanded="false" title="Menu Index">
+              <span class="line line-1"></span>
+              <span class="line line-2"></span>
+              <span class="line line-3"></span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Bottom Left Floating Audio/Discovery Glass Pill (Matching Reference Video Box) -->
+        <div class="bottom-audio-discovery-card" id="audioDiscoveryCard">
+          <button class="audio-play-circle" id="btnAudioToggle" aria-label="Toggle ambient cyberpunk audio soundtrack">
+            <span class="play-icon" id="playIconSvg">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="7 4 19 12 7 20 7 4"/></svg>
+            </span>
+          </button>
+          <div class="discovery-content" data-modal="platforms" role="button" tabindex="0">
+            <span class="discovery-tag" data-en="STRIKING DISCOVERY" data-ar="استكشاف استثنائي">STRIKING DISCOVERY</span>
+            <p class="discovery-desc" 
+               data-en="12.4k CarzUAE Users · AED 1.8M/mo Escrow · Shipped in 7–10 days"
+               data-ar="12.4 ألف مستخدم · 1.8 مليون د.إ شهرياً · تسليم خلال 7–10 أيام">
+              12.4k CarzUAE Users &middot; AED 1.8M/mo Escrow &middot; Shipped in 7–10 days
+            </p>
+          </div>
+        </div>
+
+        <!-- Right Edge Vertical Dot Pagination Indicator -->
+        <aside class="right-edge-pagination" aria-label="Highlights pagination">
+          <div class="page-dot active" data-pillar="Velocity" title="01 Velocity Acceleration"></div>
+          <div class="page-dot" data-pillar="Architecture" title="02 Multi-tenant Architecture"></div>
+          <div class="page-dot" data-pillar="Escrow" title="03 Escrow & Fintech Core"></div>
+          <div class="page-dot" data-pillar="Scalability" title="04 Scalability & Performance"></div>
+          <div class="page-dot" data-pillar="Delivery" title="05 Production Delivery"></div>
+        </aside>
+
+        <!-- Bottom Right Social Handles Dock -->
+        <footer class="bottom-right-social-dock">
+          <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-link" title="LinkedIn">IN</a>
+          <a href="https://twitter.com" target="_blank" rel="noopener" class="social-link" title="Twitter / X">TW</a>
+          <a href="https://github.com" target="_blank" rel="noopener" class="social-link" title="GitHub">GH</a>
+          <a href="https://wa.me/971500000000" target="_blank" rel="noopener" class="social-link" title="WhatsApp">WA</a>
+        </footer>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ============================================================== -->
+  <!-- Integrated Multi-Hero Modals System                            -->
+  <!-- ============================================================== -->
+
+  <!-- 1. Platforms Modal -->
+  <dialog class="equalizer-modal" id="modal-platforms">
+    <div class="modal-surface">
+      <header class="m-modal-header">
+        <div>
+          <span class="m-modal-tag">CORE PLATFORMS</span>
+          <h2 class="m-modal-title" data-en="High-Scale Marketplaces & Escrow" data-ar="الأسواق الرقمية وأنظمة الدفع">High-Scale Marketplaces & Escrow</h2>
+        </div>
+        <button class="m-modal-close" data-close-modal>&times;</button>
+      </header>
+      <div class="m-modal-content">
+        <div class="m-platform-card">
+          <div class="m-card-badge">LIVE MARKETPLACE &bull; 12,400+ USERS</div>
+          <h3>CarzUAE</h3>
+          <p data-en="Automotive marketplace connecting buyers and verified dealerships across the UAE. Engineered sub-second full-text vehicle search, multi-tiered dealer subscriptions, and automated WhatsApp lead routing." data-ar="سوق سيارات متكامل يربط المشترين بالوكلاء المعتمدين في الإمارات مع محرك بحث فوري وتوجيه آلي لمحادثات واتساب.">
+            Automotive marketplace connecting buyers and verified dealerships across the UAE. Engineered sub-second full-text vehicle search, multi-tiered dealer subscriptions, and automated WhatsApp lead routing.
+          </p>
+          <div class="m-tags"><span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span><span>Tailwind</span><span>Redis</span></div>
+        </div>
+        <div class="m-platform-card">
+          <div class="m-card-badge">ESCROW COMMERCE &bull; AED 1.8M/MO</div>
+          <h3>Designers Puzzle</h3>
+          <p data-en="Bespoke luxury interior fitout & furniture commerce platform. Features milestone-based escrow contracts, dual client/contractor dashboards, and automated invoicing." data-ar="منصة تجارة إلكترونية للأثاث الفاخر والتصميم الداخلي مع عقود دفع آمن مشروط وإدارة للمقاولين.">
+            Bespoke luxury interior fitout & furniture commerce platform. Features milestone-based escrow contracts, dual client/contractor dashboards, and automated invoicing.
+          </p>
+          <div class="m-tags"><span>React</span><span>Node.js</span><span>Stripe Escrow</span><span>AWS S3</span><span>Docker</span></div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- 2. Client Work Modal -->
+  <dialog class="equalizer-modal" id="modal-client-work">
+    <div class="modal-surface">
+      <header class="m-modal-header">
+        <div>
+          <span class="m-modal-tag">DELIVERED SYSTEMS</span>
+          <h2 class="m-modal-title" data-en="26+ Client Web Solutions" data-ar="أكثر من 26 مشروعاً للعملاء">26+ Client Web Solutions</h2>
+        </div>
+        <button class="m-modal-close" data-close-modal>&times;</button>
+      </header>
+      <div class="m-modal-content">
+        <p class="m-modal-intro" data-en="Engineered high-converting corporate portals, luxury real estate showcase platforms, hospitality reservation engines, and custom SaaS tools across Dubai, Abu Dhabi, and the GCC." data-ar="تطوير مواقع عالية التحويل للشركات، وبوابات العقارات الفاخرة، وأنظمة حجز الضيافة، وتطبيقات سحابية في الإمارات والخليج.">
+          Engineered high-converting corporate portals, luxury real estate showcase platforms, hospitality reservation engines, and custom SaaS tools across Dubai, Abu Dhabi, and the GCC.
+        </p>
+        <div class="m-works-grid">
+          <div class="m-work-item">
+            <h4>Prime Real Estate Portal</h4>
+            <p>Interactive property search with 360 virtual tours and direct broker CRM lead sync.</p>
+            <span class="tech-sub">Vue.js &middot; Mapbox &middot; Firebase</span>
+          </div>
+          <div class="m-work-item">
+            <h4>Luxury Hospitality Concierge</h4>
+            <p>Multi-currency VIP booking calendar with automated WhatsApp confirmation.</p>
+            <span class="tech-sub">Next.js &middot; Stripe &middot; Tailwind</span>
+          </div>
+          <div class="m-work-item">
+            <h4>Corporate Fleet Telemetry</h4>
+            <p>Real-time vehicle GPS tracking, maintenance alerts, and driver dispatch.</p>
+            <span class="tech-sub">React &middot; Node.js &middot; WebSockets</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- 3. About / Dossier Modal -->
+  <dialog class="equalizer-modal" id="modal-about">
+    <div class="modal-surface">
+      <header class="m-modal-header">
+        <div>
+          <span class="m-modal-tag">ARCHITECT DOSSIER</span>
+          <h2 class="m-modal-title" data-en="Bahaa Mohammed · Engineering Philosophy" data-ar="بهاء محمد · فلسفة الهندسة البرمجية">Bahaa Mohammed &middot; Engineering Philosophy</h2>
+        </div>
+        <button class="m-modal-close" data-close-modal>&times;</button>
+      </header>
+      <div class="m-modal-content">
+        <div class="about-dossier-grid">
+          <div class="dossier-col">
+            <h4 data-en="Full-Stack Product Engineering" data-ar="هندسة المنتجات البرمجية">Full-Stack Product Engineering</h4>
+            <p data-en="Based in Dubai, UAE, I bridge high-level system architecture with hands-on production code. I build resilient web platforms that handle millions of dirhams in transactions and deliver in 7–10 days with automated testing and continuous deployment." data-ar="أعمل من دبي في بناء وتصميم المنصات البرمجية التي تتحمل معاملات بملايين الدراهم، وتسليم الأنظمة المتكاملة خلال 7 إلى 10 أيام مع اختبارات مؤتمتة ونشر مستمر.">
+              Based in Dubai, UAE, I bridge high-level system architecture with hands-on production code. I build resilient web platforms that handle millions of dirhams in transactions and deliver in 7–10 days with automated testing and continuous deployment.
+            </p>
+          </div>
+          <div class="dossier-col">
+            <h4 data-en="Core Technologies" data-ar="التقنيات الأساسية">Core Technologies</h4>
+            <div class="dossier-skills">
+              <span>TypeScript</span><span>React / Next.js</span><span>Node.js / Express</span>
+              <span>PostgreSQL</span><span>Redis</span><span>Tailwind CSS</span>
+              <span>Docker</span><span>AWS & GCP</span><span>Stripe / Escrow APIs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- 4. AI Statements Modal -->
+  <dialog class="equalizer-modal" id="modal-ai">
+    <div class="modal-surface">
+      <header class="m-modal-header">
+        <div>
+          <span class="m-modal-tag">AI VELOCITY</span>
+          <h2 class="m-modal-title" data-en="AI-Augmented Engineering" data-ar="التطوير المعزز بالذكاء الاصطناعي">AI-Augmented Engineering</h2>
+        </div>
+        <button class="m-modal-close" data-close-modal>&times;</button>
+      </header>
+      <div class="m-modal-content">
+        <p class="m-modal-intro" data-en="I leverage cutting-edge LLMs and agentic workflows as an intellectual force-multiplier — accelerating scaffolding, test generation, and database schema migrations without sacrificing architectural rigor." data-ar="أستخدم نماذج الذكاء الاصطناعي والوكلاء البرمجيين لتسريع البناء وتوليد الاختبارات وهيكلة قواعد البيانات مع الحفاظ على أعلى معايير الجودة والأمان.">
+          I leverage cutting-edge LLMs and agentic workflows as an intellectual force-multiplier &mdash; accelerating scaffolding, test generation, and database schema migrations without sacrificing architectural rigor.
+        </p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- 5. Contact Modal -->
+  <dialog class="equalizer-modal" id="modal-contact">
+    <div class="modal-surface">
+      <header class="m-modal-header">
+        <div>
+          <span class="m-modal-tag">GET IN TOUCH</span>
+          <h2 class="m-modal-title" data-en="Initiate Your Production Platform" data-ar="ابدأ مشروعك البرمجي">Initiate Your Production Platform</h2>
+        </div>
+        <button class="m-modal-close" data-close-modal>&times;</button>
+      </header>
+      <div class="m-modal-content">
+        <p class="m-modal-intro" data-en="Available for high-impact platform builds, escrow fintech applications, and technical consulting across Dubai, the UAE, and global clients." data-ar="متاح لبناء المنصات البرمجية الكبرى، وأنظمة الدفع الآمن المشروط، والاستشارات التقنية في دبي والإمارات ودولياً.">
+          Available for high-impact platform builds, escrow fintech applications, and technical consulting across Dubai, the UAE, and global clients.
+        </p>
+        <div class="contact-links-list">
+          <a href="mailto:bahaa@example.com" class="contact-card-link">
+            <span>Email</span>
+            <strong>bahaa@bahaamohammed.dev</strong>
+          </a>
+          <a href="https://wa.me/971500000000" target="_blank" rel="noopener" class="contact-card-link">
+            <span>WhatsApp (Direct)</span>
+            <strong>+971 50 000 0000</strong>
+          </a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Drawer Menu Navigation Overlay -->
+  <div class="menu-drawer" id="menuDrawer" aria-hidden="true">
+    <div class="drawer-backdrop" id="drawerBackdrop"></div>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <span class="drawer-title">PORTFOLIO INDEX</span>
+        <button class="drawer-close" id="drawerCloseBtn" aria-label="Close menu">&times;</button>
+      </div>
+      <nav class="drawer-nav">
+        <a href="#about" class="drawer-link" data-modal="about">About Dossier</a>
+        <a href="#platforms" class="drawer-link" data-modal="platforms">Core Marketplaces & Escrow</a>
+        <a href="#works" class="drawer-link" data-modal="client-work">26+ Client Web Projects</a>
+        <a href="#statements" class="drawer-link" data-modal="ai">AI Velocity Statements</a>
+        <a href="#contact" class="drawer-link" data-modal="contact">Direct Contact & Dubai Booking</a>
+      </nav>
+    </div>
+  </div>
+
+  <script src="hero5.js"></script>
+</body>
+</html>
