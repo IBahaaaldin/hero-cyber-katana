@@ -18,7 +18,7 @@
 ## ✨ Features
 
 - **Interactive Architecture**: Pure vanilla HTML5, CSS3, and JavaScript with zero heavy framework bloat.
-- **Desktop First**: Designed for wide screens. It isn't fully adapted to phones yet.
+- **Works on Phones**: The layout rearranges itself for phones and tablets.
 - **High-Performance Motion**: GPU-accelerated compositing and smooth 60fps micro-interactions.
 - **Bilingual Support**: Built-in English & Arabic typography switching (Outfit, Space Grotesk, Syncopate, Tajawal).
 - **Embedded Showcase Modals**: Interactive drawers for Core Marketplaces (CarzUAE, Designers Puzzle), 26+ Client Web Projects, and Direct Contact Booking.

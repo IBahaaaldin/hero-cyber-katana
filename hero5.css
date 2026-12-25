@@ -908,6 +908,11 @@ body.lang-ar .bottom-right-social-dock {
   flex-direction: row-reverse;
 }
 
+/* Keep the letters of EQUALIZER in reading order */
+body.lang-ar .equalizer-title {
+  direction: ltr;
+}
+
 body.lang-ar .bottom-audio-discovery-card {
   left: auto;
   right: 42px;
@@ -923,4 +928,140 @@ body.lang-ar .right-edge-pagination {
 body.lang-ar .bottom-right-social-dock {
   right: auto;
   left: 42px;
+}
+
+/* ==========================================================================
+   Tablets, Phones & Short Screens
+   ========================================================================== */
+@media (max-width: 1000px), (max-height: 600px) {
+  html, body {
+    height: auto;
+    min-height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  .viewport-wrapper {
+    width: 100%;
+    height: auto;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: 12px;
+    overflow: visible;
+  }
+
+  .equalizer-card {
+    height: calc(100vh - 24px);
+    height: calc(100dvh - 24px);
+    max-height: 900px;
+    min-height: 480px;
+  }
+
+  .equalizer-content-grid {
+    padding: 16px;
+  }
+
+  /* The menu button opens the same links */
+  .equalizer-nav,
+  .right-edge-pagination {
+    display: none;
+  }
+
+  .hamburger-btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .lang-toggle-btn {
+    min-height: 40px;
+  }
+
+  .drawer-panel {
+    max-width: 86vw;
+  }
+
+  .drawer-link {
+    padding: 8px 0;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 700px) {
+  .brand-block .brand-link {
+    gap: 10px;
+  }
+
+  .brand-name {
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    line-height: 1.2;
+  }
+
+  .brand-role,
+  .lang-name {
+    display: none;
+  }
+
+  .nav-cluster {
+    gap: 8px;
+  }
+
+  .equalizer-title-wrap {
+    top: 62%;
+    width: calc(100% - 32px);
+  }
+
+  .equalizer-title {
+    font-size: clamp(24px, 9vw, 60px);
+    letter-spacing: 0;
+    text-indent: 0;
+  }
+
+  .equalizer-sub {
+    margin-top: 12px;
+    padding: 8px 16px;
+    font-size: 11px;
+    line-height: 1.5;
+    letter-spacing: 0.1em;
+    border-radius: 16px;
+  }
+
+  .bottom-audio-discovery-card,
+  body.lang-ar .bottom-audio-discovery-card {
+    left: 16px;
+    right: 16px;
+    bottom: 60px;
+    max-width: none;
+  }
+
+  .discovery-tag {
+    font-size: 10px;
+  }
+
+  .discovery-desc {
+    font-size: 13px;
+  }
+
+  .bottom-right-social-dock,
+  body.lang-ar .bottom-right-social-dock {
+    left: 16px;
+    right: 16px;
+    bottom: 12px;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .social-link {
+    padding: 10px 8px;
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+
+  .modal-surface {
+    padding: 20px;
+  }
+
+  .about-dossier-grid {
+    grid-template-columns: 1fr;
+  }
 }
